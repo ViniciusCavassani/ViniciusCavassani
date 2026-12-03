@@ -1,34 +1,35 @@
 # Olá! Eu sou o Vinicius Cavassani
 
-Sou estudante do curso técnico em Eletrônica na ETEC. Gosto de aprender na prática: monto protótipos com ESP32, integro sensores e atuadores.
+Curso Técnico em Eletrônica na ETEC Profa. Dra. Doroti Quiomi Kanashiro Toyohara. Trabalho com protótipos em ESP32, da montagem e ligação dos módulos à programação em C++ e ao diagnóstico em bancada. Também estudo Python e análise de dados com Pandas.
 
-## Projetos
+## Projetos em destaque
 
 ### [Dispenser automatizado de medicamentos com ESP32](https://github.com/ViniciusCavassani/Dispenser-arduino)
-Projeto montado fisicamente e simulado no Wokwi. Integra ESP32, RTC DS1307, LCD I2C, teclado matricial e alerta por LED; a versão expandida usa Wi-Fi/NTP e servo. [Abrir simulação no Wokwi](https://wokwi.com/projects/463943057892354049).
 
-### [Monitor de gás com ESP32 e MQ-2](https://github.com/ViniciusCavassani/Projects)
-Lê o sinal analógico do sensor MQ-2, mostra uma faixa de leitura no LCD e aciona um buzzer acima do limite configurado no código.
+Protótipo físico apresentado como TCC. O horário do alarme é cadastrado pelo teclado, o RTC DS1307 mantém a hora e o LCD mostra o estado do sistema. No disparo, o buzzer emite o alerta e o microservo SG90 avança o disco impresso em 3D em passos de 30°. O ESP32 salva a posição do servo para recuperá-la após reiniciar.
+
+[Vídeo do protótipo em funcionamento](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/videos/demonstracao-dispenser.mp4) · [Código, pinagem e instruções de uso](https://github.com/ViniciusCavassani/Dispenser-arduino#readme)
 
 ### [Carrinho de controle remoto com ESP32](https://github.com/ViniciusCavassani/carrinho-esp32-controle-remoto)
-Projeto físico escolar desenvolvido por mim. O repositório documenta o firmware de controle por Wi-Fi, usando uma página web local, e por Bluetooth Classic.
 
-### [Estudos de Python](https://github.com/ViniciusCavassani/estudos-python)
-Exercícios de aula e desafios iniciais, com anotações curtas e versões melhoradas para praticar validação de dados.
+Protótipo físico com motores controlados por ponte H. O firmware reúne uma interface web hospedada no próprio ESP32 e comandos por Bluetooth Classic. O repositório inclui o esquema, a lista de materiais e o estado dos testes do firmware combinado.
 
 ### [Amplificador estéreo com TDA2004R](https://github.com/ViniciusCavassani/amplificador-estereo-tda2004)
 
-Projeto antigo feito enquanto eu aprendia eletrônica. Desenhei o circuito no Proteus e também montei e testei fisicamente. O repositório inclui o esquema editável, uma imagem e a documentação do projeto.
+Desenhei o circuito no Proteus e montei e testei o amplificador em bancada. O repositório inclui o esquema editável, a lista de componentes e o registro do que foi testado.
 
-## Conhecimentos
+## Outros projetos e estudos
 
-- **Eletrônica:** eletrônica analógica e digital, leitura de diagramas e datasheets, montagem em protoboard, soldagem e testes com multímetro.
-- **Microcontroladores:** ESP32 e Arduino; integração de sensores e atuadores.
-- **Protocolos e módulos:** comunicação I²C e uso de módulos como LCD, RTC, keypad e servo motor.
-- **Programação:** C++ para Arduino e Python em nível básico.
-- **Ferramentas:** Arduino IDE, Wokwi, AutoCad, Proteus, EasyEDA e Cisco Packet Tracer.
-- **Projetos:** desenvolvimento e testes de protótipos com ESP32, sensores, displays e automação.
-  
+- [Monitor de gás com ESP32 e MQ-2](https://github.com/ViniciusCavassani/Projects) — leitura analógica do sensor, exibição da faixa no LCD e acionamento do buzzer acima do limite configurado no código.
+- [Estudos de Python](https://github.com/ViniciusCavassani/estudos-python) — exercícios de terminal e versões revisadas com validação de entradas, operações numéricas e tratamento de casos como divisão por zero.
+
+## Conhecimentos e ferramentas
+
+- **Eletrônica de bancada** — leitura de esquemas e folhas de dados, montagem em protoboard, soldagem e testes com multímetro.
+- **Sistemas embarcados** — ESP32, Arduino, C++, I²C, integração de sensores e atuadores e diagnóstico pelo Monitor Serial.
+- **Programação e dados** — fundamentos de Python e estudos de Pandas.
+- **Ferramentas** — Arduino IDE, Proteus, EasyEDA, AutoCAD e Cisco Packet Tracer.
+
 ## Contato
 
 - **E-mail:** [viniciuscavassani7@hotmail.com](mailto:viniciuscavassani7@hotmail.com)
