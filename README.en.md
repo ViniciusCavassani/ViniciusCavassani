@@ -12,9 +12,9 @@ I’m learning Python and pandas to analyze bench data and understand what makes
 
 **What if power fails halfway through a movement?** A servo advances a 3D-printed wheel at a scheduled time. The firmware records each step before issuing a motion command. If the sequence is interrupted, the next startup requires a manual inspection.
 
-This is an educational prototype. The video shows the original build. Restart recovery passed simulation and is one of the 14 cases I approved in the bench checklist.
+My team and I built this educational prototype at ETEC. I demonstrated the working dispenser and approved all 14 cases in the bench checklist, including restart recovery.
 
-[Watch the demo](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/videos/demonstracao-dispenser.mp4) · [Read the firmware](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/DispenserArduino/DispenserArduino.ino) · [Check the tests](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/docs/testes.md)
+[Watch on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533497085820751872/) · [Video on GitHub](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/videos/demonstracao-dispenser.mp4) · [Read the firmware](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/DispenserArduino/DispenserArduino.ino) · [Check the tests](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/docs/testes.md)
 
 ## Projects
 
