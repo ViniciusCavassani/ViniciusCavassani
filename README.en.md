@@ -8,9 +8,11 @@ I studied electronics at ETEC Pirituba in São Paulo, Brazil. I built projects w
 
 ## Completed projects
 
-### [ESP32 dispenser](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/README.en.md) · ETEC capstone
+### [Automatic medication dispenser with ESP32](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/README.en.md) · ETEC capstone
 
-My team at ETEC and I built an automatic dispenser to help older adults follow their medication schedule. At the selected time, the prototype sounds a reminder and makes the medication accessible.
+For my electronics capstone at ETEC Pirituba, my team and I built a prototype to help older adults remember when to take their medication and find the pills set aside for that time.
+
+We built an organizer around a 3D-printed wheel divided into compartments. The user sets a daily alarm on the keypad and checks the time on the display. At the scheduled time, the ESP32 sounds a reminder and a motor turns the wheel until the next compartment lines up with an opening. The pills drop into a cup at the front of the device, so the user can collect them without opening the organizer or having to choose a compartment.
 
 [Watch on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533497085820751872/) · [Video on GitHub](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/videos/demonstracao-dispenser.mp4) · [Read the firmware](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/DispenserArduino/DispenserArduino.ino) · [Check the tests](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/docs/testes.md)
 
