@@ -10,7 +10,7 @@ Estudei Eletrônica na ETEC Pirituba. Desenvolvi projetos com ESP32 e C++ que in
 
 ### [Dispenser automático de medicamentos com ESP32](https://github.com/ViniciusCavassani/Dispenser-arduino) · TCC apresentado na ETEC
 
-No meu TCC de Eletrônica, desenvolvi com meu grupo da ETEC Pirituba um protótipo para ajudar pessoas idosas a lembrar o horário dos remédios e encontrar os comprimidos que já foram separados para aquele momento.
+No meu TCC de Eletrônica, desenvolvi com meu grupo um protótipo para ajudar pessoas idosas a lembrar o horário dos remédios e encontrar os comprimidos que já foram separados para aquele momento.
 
 Criamos um organizador com um disco impresso em 3D, dividido em compartimentos. A pessoa programa um horário diário pelo teclado e confere a programação no visor. Quando chega a hora, o ESP32 aciona um aviso sonoro e um motor gira o disco até alinhar a próxima divisória com uma abertura. Os comprimidos caem em um recipiente na frente do aparelho, sem que a pessoa precise procurar a divisória certa ou abrir o organizador.
 
