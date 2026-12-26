@@ -1,38 +1,33 @@
-# Vinicius Cavassani
+![Vinicius Cavassani · ESP32, C++ and Python](https://raw.githubusercontent.com/ViniciusCavassani/ViniciusCavassani/main/assets/cavassani.svg)
 
-**Electronics and embedded systems** · [Português](README.md)
+<p align="center"><a href="https://github.com/ViniciusCavassani/ViniciusCavassani/blob/main/README.md">Português</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/vinicius-cavassani-4b12043a0/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:viniciuscavassani7@hotmail.com">E-mail</a> &nbsp;·&nbsp; <a href="#projects">Projects</a></p>
 
-I build ESP32 prototypes, from reading circuit diagrams to testing hardware on the bench. At ETEC Pirituba in São Paulo, I worked with sensors, motors and C++ interfaces. I’m learning Python and pandas to analyze the data these systems produce.
+## Electronics and embedded systems
 
-## Technical capstone
+I studied electronics at ETEC Pirituba in São Paulo, Brazil. I like tracing how an electrical signal becomes a software decision. My ESP32 projects have taken me from reading sensors and clocks to controlling motors and building C++ interfaces.
 
-### [ESP32 medication dispenser](https://github.com/ViniciusCavassani/Dispenser-arduino)
+I’m learning Python and pandas to analyze bench data and understand what makes a circuit change state.
 
-The challenge was to turn a keypad entry into a timed movement of a 3D-printed wheel. A DS1307 keeps time, an LCD displays status and an SG90 servo advances in 30° steps. The ESP32 restores the last target after a restart. Physical alignment still needs checking.
+### [ESP32 dispenser](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/README.en.md)  ·  Capstone project
 
-[![Compartment wheel on the physical prototype](https://raw.githubusercontent.com/ViniciusCavassani/Dispenser-arduino/main/images/dispenser-atual.jpg)](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/videos/demonstracao-dispenser.mp4)
+**What if power fails halfway through a movement?** A servo advances a 3D-printed wheel at a scheduled time. The firmware records each step before issuing a motion command. If the sequence is interrupted, the next startup requires a manual inspection.
 
-[Watch the demo](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/videos/demonstracao-dispenser.mp4) · [Breadboard photo](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/images/prototipo-eletronico.jpg) · [Firmware and documentation](https://github.com/ViniciusCavassani/Dispenser-arduino#readme)
+This is an educational prototype. The video shows the original build. Restart recovery has passed simulations and still needs hardware testing.
 
-Educational prototype demonstrated with mock items.
+[Watch the demo](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/videos/demonstracao-dispenser.mp4) · [Read the firmware](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/DispenserArduino/DispenserArduino.ino) · [Check the tests](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/docs/testes.md)
 
-## More hardware projects
+## Projects
 
-| [ESP32 robot car](https://github.com/ViniciusCavassani/carrinho-esp32-controle-remoto) | [Stereo amplifier](https://github.com/ViniciusCavassani/amplificador-estereo-tda2004) |
-| --- | --- |
-| [![Robot car schematic](https://raw.githubusercontent.com/ViniciusCavassani/carrinho-esp32-controle-remoto/main/images/diagramas/esquema-original.png)](https://github.com/ViniciusCavassani/carrinho-esp32-controle-remoto) | [![TDA2004R schematic](https://raw.githubusercontent.com/ViniciusCavassani/amplificador-estereo-tda2004/main/amplificador_tda2004_esquema.png)](https://github.com/ViniciusCavassani/amplificador-estereo-tda2004) |
-| A local web page and Bluetooth Classic share a motion controller. The combined firmware still needs testing on the car. | I drew the circuit in Proteus and tested the physical build. The repository includes the editable schematic. |
+| Project | Engineering question | Explore |
+| --- | --- | --- |
+| [ESP32 car](https://github.com/ViniciusCavassani/carrinho-esp32-controle-remoto/blob/main/README.en.md) | What happens if Wi-Fi or Bluetooth commands stop? | [C++ tests](https://github.com/ViniciusCavassani/carrinho-esp32-controle-remoto/blob/main/tests/controle.cpp) |
+| [Python](https://github.com/ViniciusCavassani/estudos-python/blob/main/README.en.md) | How can a name picker keep compound names and skip blank fields? | [34 cases across 30 programs](https://github.com/ViniciusCavassani/estudos-python/blob/main/VERIFICACAO.md) |
+| [Stereo amplifier](https://github.com/ViniciusCavassani/amplificador-estereo-tda2004/blob/main/README.en.md) | How does each channel reach its output? | [Proteus schematic](https://github.com/ViniciusCavassani/amplificador-estereo-tda2004/blob/main/amplificador_tda2004_esquema.png) |
+| [MQ-2 sensor](https://github.com/ViniciusCavassani/Projects/blob/main/README.en.md) | Why does the buzzer switch between readings of 2700 and 2701? | [ADC logic](https://github.com/ViniciusCavassani/Projects/blob/main/SensorDeGas.ino) |
+| [Buttons and LED](https://github.com/ViniciusCavassani/esp32-led-control/blob/main/README.en.md) | Which command wins if both buttons are pressed? | [State table](https://github.com/ViniciusCavassani/esp32-led-control/blob/main/README.en.md#state-table) |
 
-## What I’m learning
+## Tools and skills
 
-- [Python exercises](https://github.com/ViniciusCavassani/estudos-python) — comparing early exercises with revisions that handle empty inputs, division by zero and out-of-range values.
-- [MQ-2 sensor](https://github.com/ViniciusCavassani/Projects) — mapping raw ADC readings to LCD messages and a buzzer output.
-- [Buttons and an LED](https://github.com/ViniciusCavassani/esp32-led-control) — a small experiment in how input order affects the final output state.
-
-**Bench skills** · Reading schematics and datasheets, breadboarding, soldering and multimeter measurements.  
-**Tools** · Arduino IDE, Proteus, EasyEDA, AutoCAD, Cisco Packet Tracer.
-
-## Contact
-
-- **E-mail:** [viniciuscavassani7@hotmail.com](mailto:viniciuscavassani7@hotmail.com)
-- **LinkedIn:** [linkedin.com/in/vinicius-cavassani-4b12043a0](https://www.linkedin.com/in/vinicius-cavassani-4b12043a0/)
+- **Firmware** · ESP32, Arduino IDE, C++, I²C and SPI.
+- **Electronics** · Proteus, EasyEDA, reading schematics, breadboarding, soldering and multimeter measurements.
+- **Other tools** · Git, GitHub, AutoCAD and Cisco Packet Tracer.

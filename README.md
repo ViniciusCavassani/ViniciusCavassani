@@ -1,38 +1,33 @@
-# Vinicius Cavassani
+![Vinicius Cavassani · ESP32, C++ e Python](https://raw.githubusercontent.com/ViniciusCavassani/ViniciusCavassani/main/assets/cavassani.svg)
 
-**Eletrônica e sistemas embarcados** · [English](README.en.md)
+<p align="center"><a href="https://github.com/ViniciusCavassani/ViniciusCavassani/blob/main/README.en.md">English</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/vinicius-cavassani-4b12043a0/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:viniciuscavassani7@hotmail.com">E-mail</a> &nbsp;·&nbsp; <a href="#projetos">Projetos</a></p>
 
-Desenvolvo protótipos com ESP32, da leitura do esquema ao diagnóstico em bancada. Na ETEC Pirituba, integrei sensores, motores e interfaces em C++. Hoje estudo Python e pandas para analisar os dados que esses sistemas produzem.
+## Eletrônica e sistemas embarcados
 
-## Projeto de conclusão de curso
+Estudei Eletrônica na ETEC Pirituba, em São Paulo. Gosto de investigar o que acontece entre um sinal elétrico e uma decisão do programa. No ESP32, isso já me levou a trabalhar com sensores, relógios, motores e interfaces em C++.
 
-### [Dispenser de medicamentos com ESP32](https://github.com/ViniciusCavassani/Dispenser-arduino)
+Hoje estudo Python e pandas para analisar leituras de sensores e investigar por que um circuito muda de estado.
 
-O desafio foi transformar um horário digitado em um movimento do disco impresso em 3D. O DS1307 mantém a hora, o LCD mostra o estado e um servo SG90 avança em passos de 30°. Ao reiniciar, o ESP32 recupera a posição comandada. O alinhamento físico ainda exige conferência.
+### [Dispenser com ESP32](https://github.com/ViniciusCavassani/Dispenser-arduino)  ·  Projeto de conclusão de curso
 
-[![Disco compartimentado do protótipo](https://raw.githubusercontent.com/ViniciusCavassani/Dispenser-arduino/main/images/dispenser-atual.jpg)](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/videos/demonstracao-dispenser.mp4)
+**E se a energia acabar no meio de um movimento?** No meu TCC, um servo gira um disco impresso em 3D no horário cadastrado. O firmware registra cada avanço antes de acionar o servo. Se o movimento for interrompido, a próxima partida exige conferência manual.
 
-[Ver demonstração](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/videos/demonstracao-dispenser.mp4) · [Montagem eletrônica](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/images/prototipo-eletronico.jpg) · [Código e documentação](https://github.com/ViniciusCavassani/Dispenser-arduino#readme)
+O protótipo é educacional. O vídeo mostra a montagem original. A recuperação após reinício foi testada em simulação e aguarda verificação física.
 
-Protótipo educacional demonstrado com itens cenográficos.
+[Ver demonstração](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/videos/demonstracao-dispenser.mp4) · [Ler o firmware](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/DispenserArduino/DispenserArduino.ino) · [Conferir os testes](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/docs/testes.md)
 
-## Outros projetos de bancada
+## Projetos
 
-| [Carrinho com ESP32](https://github.com/ViniciusCavassani/carrinho-esp32-controle-remoto) | [Amplificador estéreo](https://github.com/ViniciusCavassani/amplificador-estereo-tda2004) |
-| --- | --- |
-| [![Esquema do carrinho](https://raw.githubusercontent.com/ViniciusCavassani/carrinho-esp32-controle-remoto/main/images/diagramas/esquema-original.png)](https://github.com/ViniciusCavassani/carrinho-esp32-controle-remoto) | [![Esquema do TDA2004R](https://raw.githubusercontent.com/ViniciusCavassani/amplificador-estereo-tda2004/main/amplificador_tda2004_esquema.png)](https://github.com/ViniciusCavassani/amplificador-estereo-tda2004) |
-| Uma página web local e o Bluetooth Classic enviam comandos de movimento. Falta validar o firmware combinado no carrinho. | Desenhei o circuito no Proteus e testei a montagem em bancada. O repositório inclui o esquema editável. |
+| Projeto | Pergunta técnica | Onde conferir |
+| --- | --- | --- |
+| [Carrinho ESP32](https://github.com/ViniciusCavassani/carrinho-esp32-controle-remoto) | Como parar se os comandos de Wi-Fi ou Bluetooth sumirem? | [Teste em C++](https://github.com/ViniciusCavassani/carrinho-esp32-controle-remoto/blob/main/tests/controle.cpp) |
+| [Python](https://github.com/ViniciusCavassani/estudos-python) | Como preservar nomes compostos e lidar com campos vazios? | [34 casos em 30 programas](https://github.com/ViniciusCavassani/estudos-python/blob/main/VERIFICACAO.md) |
+| [Amplificador estéreo](https://github.com/ViniciusCavassani/amplificador-estereo-tda2004) | Qual é o caminho de cada canal até a saída? | [Esquema no Proteus](https://github.com/ViniciusCavassani/amplificador-estereo-tda2004/blob/main/amplificador_tda2004_esquema.png) |
+| [Sensor MQ-2](https://github.com/ViniciusCavassani/Projects) | Por que o buzzer muda de estado entre 2700 e 2701? | [Leitura analógica](https://github.com/ViniciusCavassani/Projects/blob/main/SensorDeGas.ino) |
+| [Botões e LED](https://github.com/ViniciusCavassani/esp32-led-control) | Qual comando prevalece quando os dois botões são pressionados? | [Tabela de estados](https://github.com/ViniciusCavassani/esp32-led-control#tabela-de-estados) |
 
-## Estudos e ferramentas
+## Ferramentas e habilidades
 
-- [Python](https://github.com/ViniciusCavassani/estudos-python) — comparo versões dos exercícios para entender como tratar entradas vazias, divisão por zero e valores fora do domínio.
-- [Sensor MQ-2](https://github.com/ViniciusCavassani/Projects) — exploro como uma leitura analógica vira uma faixa no LCD e um alerta sonoro.
-- [Botões e LED](https://github.com/ViniciusCavassani/esp32-led-control) — um exemplo de como a ordem das leituras altera o estado final de uma saída.
-
-**Bancada** · Leitura de esquemas e folhas de dados, montagem, soldagem e medições com multímetro.  
-**Ferramentas** · Arduino IDE, Proteus, EasyEDA, AutoCAD, Cisco Packet Tracer.
-
-## Contato
-
-- **E-mail:** [viniciuscavassani7@hotmail.com](mailto:viniciuscavassani7@hotmail.com)
-- **LinkedIn:** [linkedin.com/in/vinicius-cavassani-4b12043a0](https://www.linkedin.com/in/vinicius-cavassani-4b12043a0/)
+- **Firmware** · ESP32, Arduino IDE, C++, I²C e SPI.
+- **Eletrônica** · Proteus, EasyEDA, leitura de esquemas, montagem, soldagem e medições com multímetro.
+- **Outras ferramentas** · Git, GitHub, AutoCAD e Cisco Packet Tracer.
