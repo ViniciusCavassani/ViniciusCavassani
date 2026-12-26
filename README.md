@@ -4,9 +4,9 @@
 
 ## Eletrônica e sistemas embarcados
 
-Estudei Eletrônica na ETEC Pirituba, em São Paulo. Gosto de investigar o que acontece entre um sinal elétrico e uma decisão do programa. No ESP32, isso já me levou a trabalhar com sensores, relógios, motores e interfaces em C++.
+Estudei Eletrônica na ETEC Pirituba. ESP32, me levou a trabalhar com sensores, relógios, motores e interfaces em C++.
 
-Hoje estudo Python e pandas para analisar leituras de sensores e investigar por que um circuito muda de estado.
+Hoje estudo Python e IA.
 
 ### [Dispenser com ESP32](https://github.com/ViniciusCavassani/Dispenser-arduino)  ·  Projeto de conclusão de curso
 
