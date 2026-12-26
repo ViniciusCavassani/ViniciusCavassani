@@ -10,21 +10,26 @@ I’m learning Python and pandas to analyze bench data and understand what makes
 
 ### [ESP32 dispenser](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/README.en.md)  ·  Capstone project
 
-**What if power fails halfway through a movement?** A servo advances a 3D-printed wheel at a scheduled time. The firmware records each step before issuing a motion command. If the sequence is interrupted, the next startup requires a manual inspection.
-
-My team and I built this educational prototype at ETEC. I demonstrated the working dispenser and approved all 14 cases in the bench checklist, including restart recovery.
+My team at ETEC and I built an automatic dispenser to help older adults follow their medication schedule. At the selected time, the prototype sounds a reminder and makes the medication accessible.
 
 [Watch on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533497085820751872/) · [Video on GitHub](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/videos/demonstracao-dispenser.mp4) · [Read the firmware](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/DispenserArduino/DispenserArduino.ino) · [Check the tests](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/docs/testes.md)
 
 ## Projects
 
-| Project | Engineering question | Explore |
-| --- | --- | --- |
-| [ESP32 car](https://github.com/ViniciusCavassani/carrinho-esp32-controle-remoto/blob/main/README.en.md) | What happens if Wi-Fi or Bluetooth commands stop? | [C++ tests](https://github.com/ViniciusCavassani/carrinho-esp32-controle-remoto/blob/main/tests/controle.cpp) |
-| [Python](https://github.com/ViniciusCavassani/estudos-python/blob/main/README.en.md) | How can a name picker keep compound names and skip blank fields? | [34 cases across 30 programs](https://github.com/ViniciusCavassani/estudos-python/blob/main/VERIFICACAO.md) |
-| [Stereo amplifier](https://github.com/ViniciusCavassani/amplificador-estereo-tda2004/blob/main/README.en.md) | How does each channel reach its output? | [Proteus schematic](https://github.com/ViniciusCavassani/amplificador-estereo-tda2004/blob/main/amplificador_tda2004_esquema.png) |
-| [MQ-2 sensor](https://github.com/ViniciusCavassani/Projects/blob/main/README.en.md) | Why does the buzzer switch between readings of 2700 and 2701? | [ADC logic](https://github.com/ViniciusCavassani/Projects/blob/main/SensorDeGas.ino) |
-| [Buttons and LED](https://github.com/ViniciusCavassani/esp32-led-control/blob/main/README.en.md) | Which command wins if both buttons are pressed? | [State table](https://github.com/ViniciusCavassani/esp32-led-control/blob/main/README.en.md#state-table) |
+**[Remote-controlled car](https://github.com/ViniciusCavassani/carrinho-esp32-controle-remoto/blob/main/README.en.md)** &nbsp; `ESP32` `C++`  
+A phone doubles as the car’s remote over Wi-Fi or Bluetooth. [View&nbsp;test](https://github.com/ViniciusCavassani/carrinho-esp32-controle-remoto/blob/main/tests/controle.cpp)
+
+**[Python exercises](https://github.com/ViniciusCavassani/estudos-python/blob/main/README.en.md)** &nbsp; `Python` `unittest`  
+Exercises for practicing programming logic and handling invalid input. [34&nbsp;test&nbsp;cases](https://github.com/ViniciusCavassani/estudos-python/blob/main/VERIFICACAO.md)
+
+**[Stereo amplifier](https://github.com/ViniciusCavassani/amplificador-estereo-tda2004/blob/main/README.en.md)** &nbsp; `TDA2004R` `Proteus`  
+The circuit amplifies the left and right audio channels to drive two speakers in stereo. [View&nbsp;schematic](https://github.com/ViniciusCavassani/amplificador-estereo-tda2004/blob/main/amplificador_tda2004_esquema.png)
+
+**[MQ-2 sensor monitor](https://github.com/ViniciusCavassani/Projects/blob/main/README.en.md)** &nbsp; `ESP32` `I²C`  
+A display and a buzzer make changes in the sensor reading easy to follow. [View&nbsp;code](https://github.com/ViniciusCavassani/Projects/blob/main/SensorDeGas.ino)
+
+**[Two buttons and an LED](https://github.com/ViniciusCavassani/esp32-led-control/blob/main/README.en.md)** &nbsp; `ESP32` `GPIO`  
+One button turns the LED on and the other turns it off. Neither needs to be held down. [View&nbsp;states](https://github.com/ViniciusCavassani/esp32-led-control/blob/main/README.en.md#state-table)
 
 ## Tools and skills
 

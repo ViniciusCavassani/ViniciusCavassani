@@ -10,21 +10,26 @@ Hoje estudo Python e IA.
 
 ### [Dispenser com ESP32](https://github.com/ViniciusCavassani/Dispenser-arduino)  ·  Projeto de conclusão de curso
 
-**E se a energia acabar no meio de um movimento?** No meu TCC, um servo gira um disco impresso em 3D no horário cadastrado. O firmware registra cada avanço antes de acionar o servo. Se o movimento for interrompido, a próxima partida exige conferência manual.
-
-Desenvolvi o protótipo educacional com meu grupo da ETEC e apresentei o dispenser em funcionamento. Aprovei os 14 casos do roteiro de bancada, incluindo a recuperação após reinício.
+Desenvolvi com meu grupo da ETEC um dispensador automático para ajudar idosos a seguir a rotina de medicação. No horário programado, o protótipo emite um aviso sonoro e dá acesso ao medicamento.
 
 [Vídeo no LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533497085820751872/) · [Vídeo no GitHub](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/videos/demonstracao-dispenser.mp4) · [Ler o firmware](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/DispenserArduino/DispenserArduino.ino) · [Conferir os testes](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/docs/testes.md)
 
 ## Projetos
 
-| Projeto | Pergunta técnica | Onde conferir |
-| --- | --- | --- |
-| [Carrinho ESP32](https://github.com/ViniciusCavassani/carrinho-esp32-controle-remoto) | Como parar se os comandos de Wi-Fi ou Bluetooth sumirem? | [Teste em C++](https://github.com/ViniciusCavassani/carrinho-esp32-controle-remoto/blob/main/tests/controle.cpp) |
-| [Python](https://github.com/ViniciusCavassani/estudos-python) | Como preservar nomes compostos e lidar com campos vazios? | [34 casos em 30 programas](https://github.com/ViniciusCavassani/estudos-python/blob/main/VERIFICACAO.md) |
-| [Amplificador estéreo](https://github.com/ViniciusCavassani/amplificador-estereo-tda2004) | Qual é o caminho de cada canal até a saída? | [Esquema no Proteus](https://github.com/ViniciusCavassani/amplificador-estereo-tda2004/blob/main/amplificador_tda2004_esquema.png) |
-| [Sensor MQ-2](https://github.com/ViniciusCavassani/Projects) | Por que o buzzer muda de estado entre 2700 e 2701? | [Leitura analógica](https://github.com/ViniciusCavassani/Projects/blob/main/SensorDeGas.ino) |
-| [Botões e LED](https://github.com/ViniciusCavassani/esp32-led-control) | Qual comando prevalece quando os dois botões são pressionados? | [Tabela de estados](https://github.com/ViniciusCavassani/esp32-led-control#tabela-de-estados) |
+**[Carrinho de controle remoto](https://github.com/ViniciusCavassani/carrinho-esp32-controle-remoto)** &nbsp; `ESP32` `C++`  
+O celular funciona como controle do carrinho por Wi-Fi ou Bluetooth. [Ver&nbsp;teste](https://github.com/ViniciusCavassani/carrinho-esp32-controle-remoto/blob/main/tests/controle.cpp)
+
+**[Estudos de Python](https://github.com/ViniciusCavassani/estudos-python)** &nbsp; `Python` `unittest`  
+Exercícios para praticar lógica e aprender a tratar erros de entrada. [34&nbsp;casos&nbsp;de&nbsp;teste](https://github.com/ViniciusCavassani/estudos-python/blob/main/VERIFICACAO.md)
+
+**[Amplificador estéreo](https://github.com/ViniciusCavassani/amplificador-estereo-tda2004)** &nbsp; `TDA2004R` `Proteus`  
+O circuito amplifica os canais esquerdo e direito para reproduzir som estéreo em dois alto-falantes. [Ver&nbsp;esquema](https://github.com/ViniciusCavassani/amplificador-estereo-tda2004/blob/main/amplificador_tda2004_esquema.png)
+
+**[Monitor com sensor MQ-2](https://github.com/ViniciusCavassani/Projects)** &nbsp; `ESP32` `I²C`  
+O protótipo usa um visor e um aviso sonoro para demonstrar variações na leitura do sensor. [Ver&nbsp;código](https://github.com/ViniciusCavassani/Projects/blob/main/SensorDeGas.ino)
+
+**[Dois botões e um LED](https://github.com/ViniciusCavassani/esp32-led-control)** &nbsp; `ESP32` `GPIO`  
+Um botão liga o LED e outro o desliga, sem precisar manter nenhum deles pressionado. [Ver&nbsp;estados](https://github.com/ViniciusCavassani/esp32-led-control#tabela-de-estados)
 
 ## Ferramentas e habilidades
 
