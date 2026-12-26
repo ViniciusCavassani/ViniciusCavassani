@@ -12,7 +12,7 @@ Hoje estudo Python e IA.
 
 **E se a energia acabar no meio de um movimento?** No meu TCC, um servo gira um disco impresso em 3D no horário cadastrado. O firmware registra cada avanço antes de acionar o servo. Se o movimento for interrompido, a próxima partida exige conferência manual.
 
-O protótipo é educacional. O vídeo mostra a montagem original. A recuperação após reinício foi testada em simulação e aguarda verificação física.
+O protótipo é educacional. O vídeo mostra a montagem original. A recuperação após reinício passou na simulação e faz parte dos 14 casos que aprovei no roteiro de bancada.
 
 [Ver demonstração](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/videos/demonstracao-dispenser.mp4) · [Ler o firmware](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/DispenserArduino/DispenserArduino.ino) · [Conferir os testes](https://github.com/ViniciusCavassani/Dispenser-arduino/blob/main/docs/testes.md)
 
