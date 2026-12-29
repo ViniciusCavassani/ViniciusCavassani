@@ -1,4 +1,4 @@
-![Vinicius Cavassani · ESP32, C++ and Python](https://raw.githubusercontent.com/ViniciusCavassani/ViniciusCavassani/main/assets/cavassani.svg)
+![Vinicius Cavassani — Embedded Systems, C++ and Python. ESP32 board.](https://raw.githubusercontent.com/ViniciusCavassani/ViniciusCavassani/main/assets/vinicius-esp32.png)
 
 <p align="center"><a href="https://github.com/ViniciusCavassani/ViniciusCavassani/blob/main/README.md">Português</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/vinicius-cavassani-4b12043a0/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:viniciuscavassani7@hotmail.com">E-mail</a> &nbsp;·&nbsp; <a href="#completed-projects">Projects</a></p>
 
