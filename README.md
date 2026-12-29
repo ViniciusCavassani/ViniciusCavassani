@@ -37,4 +37,4 @@ Exercícios para praticar lógica e aprender a tratar erros de entrada. [34&nbsp
 
 - **Firmware** · ESP32, Arduino IDE, C++, I²C e SPI.
 - **Eletrônica** · Proteus, EasyEDA, leitura de esquemas, montagem, soldagem e medições com multímetro.
-- **Outras ferramentas** · Git, GitHub, AutoCAD e Cisco Packet Tracer.
+- **Outras ferramentas** · Git, GitHub, AutoCAD, Tinkercad, Cisco Packet Tracer, EasyEDA e Proteus.
